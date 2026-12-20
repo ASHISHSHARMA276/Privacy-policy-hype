@@ -1,40 +1,48 @@
 # HYPE MUSIC — TERMS OF SERVICE
 
-<p align="center">   \<img src="[https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Music-Without%20Limits-9146FF?style=for-the-badge&logo=spotify&logoColor=white](https://img.shields.io/badge/Music-Without%20Limits-9146FF?style=for-the-badge\&logo=spotify\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Status-Official%20Terms-00C853?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/Status-Official%20Terms-00C853?style=for-the-badge\&logo=shield\&logoColor=white)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Music-Without%20Limits-9146FF?style=for-the-badge&logo=spotify&logoColor=white](https://img.shields.io/badge/Music-Without%20Limits-9146FF?style=for-the-badge\&logo=spotify\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Status-Official%20Terms-00C853?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/Status-Official%20Terms-00C853?style=for-the-badge\&logo=shield\&logoColor=white)" />
+\</p>
 
-\<p align="center">   \<strong>🎶 One Platform. Endless Music Possibilities.\</strong>   \<br/>   \<sub>Everything you need for a better music experience.\</sub> \</p>
+\<p align="center">
+&#x20; \<strong>🎶 One Platform. Endless Music Possibilities.\</strong>
+&#x20; \<br/>
+&#x20; \<sub>Everything you need for a better music experience.\</sub>
+\</p>
 
 ---
 
-| Terms Information  | Details                   |
-| :----------------- | :------------------------ |
-| **Project**        | Hype Music                |
-| **Effective Date** | December 20, 2026         |
-| **Last Updated**   | December 20, 2026         |
-| **Services**       | Discord Bot & Website     |
-| **Infrastructure** | Hype Music — Self-managed |
-| **Powered By**     | Floovi Host               |
+| Terms Information  | Details                             |
+| :----------------- | :---------------------------------- |
+| **Project**        | Hype Music                          |
+| **Effective Date** | December 20, 2026                   |
+| **Last Updated**   | December 20, 2026                   |
+| **Services**       | Discord Bot & Website               |
+| **Infrastructure** | Hype Music — Powered by Floovi Host |
+| **Database**       | Hype Music Application Database     |
 
 ---
 
 ## 📑 Table of Contents
 
-- [Acceptance of Terms](#-1-acceptance-of-terms)
-- [About Hype Music](#-2-about-hype-music)
-- [Music Sources](#-3-music-sources)
-- [Command Systems](#️-4-command-systems)
-- [Website & Discord Integration](#-5-website--discord-integration)
-- [User Responsibilities](#-6-user-responsibilities)
-- [Prohibited Activities](#-7-prohibited-activities)
-- [Music & Copyright](#️-8-music--copyright)
-- [Third-Party Services](#-9-third-party-services)
-- [Service Availability](#️-10-service-availability)
-- [User Data](#️-11-user-data)
-- [Suspension & Termination](#-12-suspension--termination)
-- [Disclaimer & Liability](#️-13-disclaimer--liability)
-- [Changes to the Service](#-14-changes-to-the-service)
-- [Changes to These Terms](#-15-changes-to-these-terms)
-- [Contact & Support](#-16-contact--support)
+- [Acceptance of Terms](#1-acceptance-of-terms)
+- [About Hype Music](#2-about-hype-music)
+- [Music Sources](#3-music-sources)
+- [Command Systems](#4-command-systems)
+- [Website & Discord Integration](#5-website--discord-integration)
+- [User Responsibilities](#6-user-responsibilities)
+- [Prohibited Activities](#7-prohibited-activities)
+- [Music & Copyright](#8-music--copyright)
+- [Third-Party Services](#9-third-party-services)
+- [Service Availability](#10-service-availability)
+- [User Data](#11-user-data)
+- [Suspension & Termination](#12-suspension--termination)
+- [Disclaimer & Liability](#13-disclaimer--liability)
+- [Changes to the Service](#14-changes-to-the-service)
+- [Changes to These Terms](#15-changes-to-these-terms)
+- [Contact & Support](#16-contact--support)
 
 ---
 
@@ -75,19 +83,16 @@ Features and availability may change as development progresses.
 
 Hype Music is designed to integrate with multiple music providers, potentially including:
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/YouTube%20Music-FF0033?style=for-the-badge&logo=youtubemusic&logoColor=white](https://img.shields.io/badge/YouTube%20Music-FF0033?style=for-the-badge\&logo=youtubemusic\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge\&logo=spotify\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Deezer-FEAA2D?style=for-the-badge&logo=deezer&logoColor=black](https://img.shields.io/badge/Deezer-FEAA2D?style=for-the-badge\&logo=deezer\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Apple%20Music-FA243C?style=for-the-badge&logo=applemusic&logoColor=white](https://img.shields.io/badge/Apple%20Music-FA243C?style=for-the-badge\&logo=applemusic\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SoundCloud-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white](https://img.shields.io/badge/SoundCloud-FF5500?style=for-the-badge\&logo=soundcloud\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Amazon%20Music-00A8E1?style=for-the-badge&logo=amazonmusic&logoColor=white](https://img.shields.io/badge/Amazon%20Music-00A8E1?style=for-the-badge\&logo=amazonmusic\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandora-3668FF?style=for-the-badge&logo=pandora&logoColor=white](https://img.shields.io/badge/Pandora-3668FF?style=for-the-badge\&logo=pandora\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JioSaavn-2BC5B4?style=for-the-badge](https://img.shields.io/badge/JioSaavn-2BC5B4?style=for-the-badge)" />
-\</p>
-
-Additional music providers may be supported in the future.
+- ▶️ YouTube
+- 🎵 YouTube Music
+- 🟢 Spotify
+- 🎼 Deezer
+- 🍎 Apple Music
+- ☁️ SoundCloud
+- 📦 Amazon Music
+- 📻 Pandora
+- 🎶 JioSaavn
+- 🌐 Additional supported providers.
 
 Provider availability depends on technical compatibility, regional restrictions, licensing, and third-party policies.
 
@@ -107,7 +112,7 @@ Use traditional text-based commands with the configured prefix.
 
 ### ⚡ No-Prefix Commands
 
-Execute supported commands without entering a traditional command prefix, where enabled.
+Execute supported commands without entering a traditional command prefix.
 
 Each interaction system may have different functionality and permissions.
 
@@ -156,7 +161,6 @@ The following activities are strictly prohibited:
 - Disrupting music playback or platform functionality.
 - Using Hype Music for illegal activities.
 - Violating third-party intellectual property rights.
-- Attempting to access, modify, or delete another user's data without authorization.
 
 Violations may result in restrictions or termination of access.
 
@@ -183,13 +187,13 @@ Features such as saved tracks, liked songs, playlists, and track grabbing do not
 
 ## 9. Third-Party Services
 
-Hype Music may depend on third-party platforms and services, including:
+Hype Music may integrate with or depend on third-party platforms and services, including:
 
 - Discord.
 - Music providers.
 - External APIs and integrations.
 
-These services operate independently.
+These services operate independently and are subject to their own terms, policies, and availability.
 
 We are not responsible for third-party outages, policy changes, restrictions, or failures outside our reasonable control.
 
@@ -206,7 +210,7 @@ However, uninterrupted availability cannot be guaranteed.
 Service interruptions may occur due to:
 
 - Scheduled maintenance.
-- Infrastructure or hardware failures.
+- Hosting infrastructure failures.
 - Database connectivity issues.
 - Discord API limitations.
 - Music provider outages.
@@ -216,12 +220,6 @@ Service interruptions may occur due to:
 We reserve the right to temporarily suspend or modify services when necessary.
 
 ## 11. User Data
-
-Hype Music operates its own application database and hosting infrastructure.
-
-Our application, database, and backend infrastructure are managed by Hype Music and powered by Floovi Host.
-
-Hype Music does not use MongoDB or rely on an external hosting provider for its application infrastructure.
 
 Hype Music may store information necessary to provide its functionality.
 
@@ -235,11 +233,11 @@ This may include:
 - Server configurations.
 - Playback settings.
 
+Hype Music operates its own application database and hosting infrastructure, powered by Floovi Host.
+
 Data handling is governed by our [Privacy Policy](./PRIVACY_POLICY.md).
 
-We take reasonable steps to protect stored information, but no online system can guarantee absolute security.
-
-We do not guarantee indefinite availability of user-generated configurations or saved data.
+We take reasonable steps to protect stored information. However, we do not guarantee indefinite availability of user-generated configurations or saved data.
 
 ## ⛔ 12. Suspension & Termination
 
