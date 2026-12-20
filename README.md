@@ -1,27 +1,27 @@
 # HYPE MUSIC — TERMS OF SERVICE
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Music-Without%20Limits-9146FF?style=for-the-badge&logo=spotify&logoColor=white](https://img.shields.io/badge/Music-Without%20Limits-9146FF?style=for-the-badge\&logo=spotify\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Official%20Terms-00C853?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/Status-Official%20Terms-00C853?style=for-the-badge\&logo=shield\&logoColor=white)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  <img src="https://img.shields.io/badge/Music-Without%20Limits-9146FF?style=for-the-badge&logo=spotify&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Official%20Terms-00C853?style=for-the-badge&logo=shield&logoColor=white" />
+</p>
 
-\<p align="center">
-&#x20; \<strong>🎶 One Platform. Endless Music Possibilities.\</strong>
-&#x20; \<br/>
-&#x20; \<sub>Everything you need for a better music experience.\</sub>
-\</p>
+<p align="center">
+  <strong>🎶 One Platform. Endless Music Possibilities.</strong>
+  <br/>
+  <sub>Everything you need for a better music experience.</sub>
+</p>
 
 ---
 
-| Terms Information  | Details                             |
-| :----------------- | :---------------------------------- |
-| **Project**        | Hype Music                          |
-| **Effective Date** | December 20, 2026                   |
-| **Last Updated**   | December 20, 2026                   |
-| **Services**       | Discord Bot & Website               |
-| **Infrastructure** | Hype Music — Powered by Floovi Host |
-| **Database**       | Hype Music Application Database     |
+| Terms Information | Details |
+|:---|:---|
+| **Project** | Hype Music |
+| **Effective Date** | December 20, 2026 |
+| **Last Updated** | December 20, 2026 |
+| **Services** | Discord Bot & Website |
+| **Infrastructure** | Powered by Floovi Host |
+| **Database** | Hype Music Managed Database |
 
 ---
 
@@ -62,20 +62,20 @@ Hype Music is a next-generation music platform designed to provide advanced musi
 
 Our ecosystem may include:
 
-| ✨ Feature             | Description                                       |
-| :-------------------- | :------------------------------------------------ |
-| 🎧 Advanced Playback  | Enhanced music playback functionality             |
-| 🔊 Audio Quality      | Configurable playback quality where supported     |
-| 📋 Advanced Queue     | Intelligent queue management                      |
-| 🔀 Smart Shuffle      | Enhanced music shuffling                          |
-| 🤖 Autoplay           | Automatic music recommendations and continuation  |
-| 💿 Multiple Playlists | Create and manage music collections               |
-| ❤️ Like System        | Save favorite tracks                              |
-| 📥 Music Saving       | Save supported music metadata and references      |
-| 🎵 Track Grabber      | Retrieve supported track information              |
-| ⏩ Seek Controls       | Control playback position                         |
-| 🌐 Web Dashboard      | Manage supported music features through a website |
-| 💬 Discord Controls   | Manage music directly through Discord             |
+| ✨ Feature | Description |
+|:---|:---|
+| 🎧 Advanced Playback | Enhanced music playback functionality |
+| 🔊 Audio Quality | Configurable playback quality where supported |
+| 📋 Advanced Queue | Intelligent queue management |
+| 🔀 Smart Shuffle | Enhanced music shuffling |
+| 🤖 Autoplay | Automatic music recommendations and continuation |
+| 💿 Multiple Playlists | Create and manage music collections |
+| ❤️ Like System | Save favorite tracks |
+| 📥 Music Saving | Save supported music metadata and references |
+| 🎵 Track Grabber | Retrieve supported track information |
+| ⏩ Seek Controls | Control playback position |
+| 🌐 Web Dashboard | Manage supported music features through a website |
+| 💬 Discord Controls | Manage music directly through Discord |
 
 Features and availability may change as development progresses.
 
@@ -164,7 +164,7 @@ The following activities are strictly prohibited:
 
 Violations may result in restrictions or termination of access.
 
-## ⚖️ 8. Music & Copyright
+## 8. Music & Copyright
 
 Hype Music provides music discovery, metadata, and playback functionality through supported integrations.
 
@@ -187,13 +187,13 @@ Features such as saved tracks, liked songs, playlists, and track grabbing do not
 
 ## 9. Third-Party Services
 
-Hype Music may integrate with or depend on third-party platforms and services, including:
+Hype Music may integrate with third-party platforms and services, including:
 
 - Discord.
 - Music providers.
 - External APIs and integrations.
 
-These services operate independently and are subject to their own terms, policies, and availability.
+These services operate independently and may have their own terms, policies, and availability requirements.
 
 We are not responsible for third-party outages, policy changes, restrictions, or failures outside our reasonable control.
 
@@ -210,7 +210,7 @@ However, uninterrupted availability cannot be guaranteed.
 Service interruptions may occur due to:
 
 - Scheduled maintenance.
-- Hosting infrastructure failures.
+- Infrastructure maintenance or technical failures.
 - Database connectivity issues.
 - Discord API limitations.
 - Music provider outages.
@@ -233,11 +233,11 @@ This may include:
 - Server configurations.
 - Playback settings.
 
-Hype Music operates its own application database and hosting infrastructure, powered by Floovi Host.
+Hype Music operates its own application database and hosting infrastructure, powered by **Floovi Host**.
 
 Data handling is governed by our [Privacy Policy](./PRIVACY_POLICY.md).
 
-We take reasonable steps to protect stored information. However, we do not guarantee indefinite availability of user-generated configurations or saved data.
+We take reasonable measures to protect stored information, but cannot guarantee indefinite availability of user-generated configurations or saved data.
 
 ## ⛔ 12. Suspension & Termination
 
@@ -299,4 +299,18 @@ Contact the Hype Music development team through our official support channels.
 
 ---
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/HYPE%20MUSIC-Beyond%20Playback-9146FF?style=for-the-badge](https://img.shields.io/badge/HYPE%20MUSIC-Beyond%20Playback-9146FF?style=for-the-badge)" />   \<br/>\<br/>   \<strong>HYPE MUSIC\</strong>   \<br/>   \<sub>One Platform. Endless Music Possibilities.\</sub>   \<br/>\<br/>   \<img src="[https://img.shields.io/badge/POWERED%20BY-FLOOVI%20HOST-00C2D1?style=for-the-badge](https://img.shields.io/badge/POWERED%20BY-FLOOVI%20HOST-00C2D1?style=for-the-badge)" />   \<br/>   \<strong>Infrastructure Powered by \<a href="[https://floovihost.xyz](https://floovihost.xyz)">Floovi Host\</a>\</strong>   \<br/>   \<sub>Our Infrastructure. Our Technology. Our Music Experience.\</sub>   \<br/>\<br/>   \<sub>© 2026 Hype Music. All rights reserved.\</sub> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HYPE%20MUSIC-Beyond%20Playback-9146FF?style=for-the-badge" />
+  <br/><br/>
+  <strong>HYPE MUSIC</strong>
+  <br/>
+  <sub>One Platform. Endless Music Possibilities.</sub>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/POWERED%20BY-FLOOVI%20HOST-00C2D1?style=for-the-badge" />
+  <br/>
+  <strong>Infrastructure Powered by <a href="https://floovihost.xyz">Floovi Host</a></strong>
+  <br/>
+  <sub>Our Infrastructure. Our Technology. Our Music Experience.</sub>
+  <br/><br/>
+  <sub>© 2026 Hype Music. All rights reserved.</sub>
+</p>
