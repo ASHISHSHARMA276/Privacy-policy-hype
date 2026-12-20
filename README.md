@@ -1,4 +1,4 @@
-# 📜 HYPE MUSIC — TERMS OF SERVICE
+# HYPE MUSIC — TERMS OF SERVICE
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
@@ -14,38 +14,38 @@
 
 ---
 
-| 📌 Terms Information | Details |
+|  Terms Information | Details |
 |:---|:---|
 | **Project** | Hype Music |
 | **Effective Date** | December 20, 2026 |
 | **Last Updated** | December 20, 2026 |
 | **Services** | Discord Bot & Website |
-| **Database** | MongoDB |
+| **Database** | FlooviHost (Paid) |
 
 ---
 
 ## 📑 Table of Contents
 
-- [👋 1. Acceptance of Terms](#-1-acceptance-of-terms)
-- [🎧 2. About Hype Music](#-2-about-hype-music)
-- [🌍 3. Music Sources](#-3-music-sources)
-- [⌨️ 4. Command Systems](#️-4-command-systems)
-- [🌐 5. Website & Discord Integration](#-5-website--discord-integration)
-- [👤 6. User Responsibilities](#-6-user-responsibilities)
-- [🚫 7. Prohibited Activities](#-7-prohibited-activities)
-- [©️ 8. Music & Copyright](#️-8-music--copyright)
-- [🔗 9. Third-Party Services](#-9-third-party-services)
-- [⚙️ 10. Service Availability](#️-10-service-availability)
-- [🗄️ 11. User Data](#️-11-user-data)
-- [⛔ 12. Suspension & Termination](#-12-suspension--termination)
-- [⚖️ 13. Disclaimer & Liability](#️-13-disclaimer--liability)
-- [🔄 14. Changes to the Service](#-14-changes-to-the-service)
-- [📜 15. Changes to These Terms](#-15-changes-to-these-terms)
-- [📬 16. Contact & Support](#-16-contact--support)
+- 1.[Acceptance of Terms](#-1-acceptance-of-terms)
+- 2.[About Hype Music](#-2-about-hype-music)
+- 3.[Music Sources](#-3-music-sources)
+- 4.[Command Systems](#️-4-command-systems)
+- 5.[Website & Discord Integration](#-5-website--discord-integration)
+- 6.[User Responsibilities](#-6-user-responsibilities)
+- 7.[Prohibited Activities](#-7-prohibited-activities)
+- 8.[Music & Copyright](#️-8-music--copyright)
+- 9.[Third-Party Services](#-9-third-party-services)
+- 10.[Service Availability](#️-10-service-availability)
+- 11.[User Data](#️-11-user-data)
+- 12.[Suspension & Termination](#-12-suspension--termination)
+- 13.[Disclaimer & Liability](#️-13-disclaimer--liability)
+- 14.[Changes to the Service](#-14-changes-to-the-service)
+- 15.[Changes to These Terms](#-15-changes-to-these-terms)
+- 16.[Contact & Support](#-16-contact--support)
 
 ---
 
-## 👋 1. Acceptance of Terms
+##   1. Acceptance of Terms
 
 Welcome to **Hype Music**!
 
@@ -55,13 +55,13 @@ These Terms apply to all users interacting with Hype Music through Discord or ou
 
 If you do not agree with these Terms, please discontinue using our services.
 
-## 🎧 2. About Hype Music
+##  2. About Hype Music
 
 Hype Music is a next-generation music platform designed to provide advanced music playback, personalized listening, and intelligent music management.
 
 Our ecosystem may include:
 
-| ✨ Feature | 📝 Description |
+| ✨ Feature | Description |
 |:---|:---|
 | 🎧 Advanced Playback | Enhanced music playback functionality |
 | 🔊 Audio Quality | Configurable playback quality where supported |
@@ -78,7 +78,7 @@ Our ecosystem may include:
 
 Features and availability may change as development progresses.
 
-## 🌍 3. Music Sources
+##  3. Music Sources
 
 Hype Music is designed to integrate with multiple music providers, potentially including:
 
@@ -117,7 +117,7 @@ Each interaction system may have different functionality and permissions.
 
 Users must not exploit these systems or bypass established restrictions.
 
-## 🌐 5. Website & Discord Integration
+##  5. Website & Discord Integration
 
 Hype Music may provide a web-based control platform integrated with the Discord bot.
 
@@ -134,7 +134,7 @@ Some features may require authentication or appropriate permissions.
 
 Users are responsible for protecting their account credentials and authentication sessions.
 
-## 👤 6. User Responsibilities
+##  6. User Responsibilities
 
 By using Hype Music, you agree to:
 
@@ -147,7 +147,7 @@ By using Hype Music, you agree to:
 - Respect other users and their privacy.
 - Avoid disrupting platform operations.
 
-## 🚫 7. Prohibited Activities
+##  7. Prohibited Activities
 
 The following activities are strictly prohibited:
 
@@ -160,10 +160,11 @@ The following activities are strictly prohibited:
 - Disrupting music playback or platform functionality.
 - Using Hype Music for illegal activities.
 - Violating third-party intellectual property rights.
+- Disrespecting Team and Owner may lead to special treatment.
 
 Violations may result in restrictions or termination of access.
 
-## ©️ 8. Music & Copyright
+##  8. Music & Copyright
 
 Hype Music provides music discovery, metadata, and playback functionality through supported integrations.
 
@@ -184,12 +185,11 @@ Users must not use Hype Music to:
 
 Features such as saved tracks, liked songs, playlists, and track grabbing do not automatically grant ownership or redistribution rights.
 
-## 🔗 9. Third-Party Services
+##  9. Third-Party Services
 
 Hype Music may depend on third-party platforms and infrastructure, including:
 
 - Discord.
-- MongoDB.
 - Music providers.
 - Hosting providers.
 - External APIs and integrations.
@@ -220,7 +220,7 @@ Service interruptions may occur due to:
 
 We reserve the right to temporarily suspend or modify services when necessary.
 
-## 🗄️ 11. User Data
+##  11. User Data
 
 Hype Music may store information necessary to provide its functionality.
 
@@ -282,7 +282,7 @@ We may introduce new features, improve existing functionality, update music inte
 
 Changes may be made without individual prior notification where permitted by applicable law.
 
-## 📜 15. Changes to These Terms
+##  15. Changes to These Terms
 
 We reserve the right to update or modify these Terms at any time.
 
