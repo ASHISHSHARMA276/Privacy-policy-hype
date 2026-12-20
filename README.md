@@ -1,16 +1,16 @@
 # HYPE MUSIC — TERMS OF SERVICE
 
-<p align="center">
+\<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/Music-Without%20Limits-9146FF?style=for-the-badge&logo=spotify&logoColor=white](https://img.shields.io/badge/Music-Without%20Limits-9146FF?style=for-the-badge\&logo=spotify\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/Status-Official%20Terms-00C853?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/Status-Official%20Terms-00C853?style=for-the-badge\&logo=shield\&logoColor=white)" />
-</p>
+\</p>
 
-<p align="center">
+\<p align="center">
 &#x20; \<strong>🎶 One Platform. Endless Music Possibilities.\</strong>
 &#x20; \<br/>
 &#x20; \<sub>Everything you need for a better music experience.\</sub>
-</p>
+\</p>
 
 ---
 
@@ -299,4 +299,4 @@ Contact the Hype Music development team through our official support channels.
 
 ---
 
-<p align="center">   \<img src="[https://img.shields.io/badge/HYPE%20MUSIC-Beyond%20Playback-9146FF?style=for-the-badge](https://img.shields.io/badge/HYPE%20MUSIC-Beyond%20Playback-9146FF?style=for-the-badge)" />   \<br/>\<br/>   \<strong>HYPE MUSIC\</strong>   \<br/>   \<sub>One Platform. Endless Music Possibilities.\</sub>   \<br/>\<br/>   \<img src="[https://img.shields.io/badge/POWERED%20BY-FLOOVI%20HOST-00C2D1?style=for-the-badge](https://img.shields.io/badge/POWERED%20BY-FLOOVI%20HOST-00C2D1?style=for-the-badge)" />   \<br/>   \<strong>Infrastructure Powered by \<a href="[https://floovihost.xyz](https://floovihost.xyz)">Floovi Host\</a>\</strong>   \<br/>   \<sub>Our Infrastructure. Our Technology. Our Music Experience.\</sub>   \<br/>\<br/>   \<sub>© 2026 Hype Music. All rights reserved.\</sub> </p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/HYPE%20MUSIC-Beyond%20Playback-9146FF?style=for-the-badge](https://img.shields.io/badge/HYPE%20MUSIC-Beyond%20Playback-9146FF?style=for-the-badge)" />   \<br/>\<br/>   \<strong>HYPE MUSIC\</strong>   \<br/>   \<sub>One Platform. Endless Music Possibilities.\</sub>   \<br/>\<br/>   \<img src="[https://img.shields.io/badge/POWERED%20BY-FLOOVI%20HOST-00C2D1?style=for-the-badge](https://img.shields.io/badge/POWERED%20BY-FLOOVI%20HOST-00C2D1?style=for-the-badge)" />   \<br/>   \<strong>Infrastructure Powered by \<a href="[https://floovihost.xyz](https://floovihost.xyz)">Floovi Host\</a>\</strong>   \<br/>   \<sub>Our Infrastructure. Our Technology. Our Music Experience.\</sub>   \<br/>\<br/>   \<sub>© 2026 Hype Music. All rights reserved.\</sub> \</p>
