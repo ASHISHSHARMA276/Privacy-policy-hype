@@ -1,16 +1,8 @@
 # HYPE MUSIC — TERMS OF SERVICE
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Music-Without%20Limits-9146FF?style=for-the-badge&logo=spotify&logoColor=white](https://img.shields.io/badge/Music-Without%20Limits-9146FF?style=for-the-badge\&logo=spotify\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Official%20Terms-00C853?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/Status-Official%20Terms-00C853?style=for-the-badge\&logo=shield\&logoColor=white)" />
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Platform-Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Music-Without%20Limits-9146FF?style=for-the-badge&logo=spotify&logoColor=white](https://img.shields.io/badge/Music-Without%20Limits-9146FF?style=for-the-badge\&logo=spotify\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Status-Official%20Terms-00C853?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/Status-Official%20Terms-00C853?style=for-the-badge\&logo=shield\&logoColor=white)" /> \</p>
 
-\<p align="center">
-&#x20; \<strong>🎶 One Platform. Endless Music Possibilities.\</strong>
-&#x20; \<br/>
-&#x20; \<sub>Everything you need for a better music experience.\</sub>
-\</p>
+\<p align="center">   \<strong>🎶 One Platform. Endless Music Possibilities.\</strong>   \<br/>   \<sub>Everything you need for a better music experience.\</sub> \</p>
 
 ---
 
