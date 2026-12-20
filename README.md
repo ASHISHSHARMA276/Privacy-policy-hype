@@ -26,22 +26,22 @@
 
 ## 📑 Table of Contents
 
-- 1.[Acceptance of Terms](#-1-acceptance-of-terms)
-- 2.[About Hype Music](#-2-about-hype-music)
-- 3.[Music Sources](#-3-music-sources)
-- 4.[Command Systems](#️-4-command-systems)
-- 5.[Website & Discord Integration](#-5-website--discord-integration)
-- 6.[User Responsibilities](#-6-user-responsibilities)
-- 7.[Prohibited Activities](#-7-prohibited-activities)
-- 8.[Music & Copyright](#️-8-music--copyright)
-- 9.[Third-Party Services](#-9-third-party-services)
-- 10.[Service Availability](#️-10-service-availability)
-- 11.[User Data](#️-11-user-data)
-- 12.[Suspension & Termination](#-12-suspension--termination)
-- 13.[Disclaimer & Liability](#️-13-disclaimer--liability)
-- 14.[Changes to the Service](#-14-changes-to-the-service)
-- 15.[Changes to These Terms](#-15-changes-to-these-terms)
-- 16.[Contact & Support](#-16-contact--support)
+- [Acceptance of Terms](#-1-acceptance-of-terms)
+- [About Hype Music](#-2-about-hype-music)
+- [Music Sources](#-3-music-sources)
+- [Command Systems](#️-4-command-systems)
+- [Website & Discord Integration](#-5-website--discord-integration)
+- [User Responsibilities](#-6-user-responsibilities)
+- [Prohibited Activities](#-7-prohibited-activities)
+- [Music & Copyright](#️-8-music--copyright)
+- [Third-Party Services](#-9-third-party-services)
+- [Service Availability](#️-10-service-availability)
+- [User Data](#️-11-user-data)
+- [Suspension & Termination](#-12-suspension--termination)
+- [Disclaimer & Liability](#️-13-disclaimer--liability)
+- [Changes to the Service](#-14-changes-to-the-service)
+- [Changes to These Terms](#-15-changes-to-these-terms)
+- [Contact & Support](#-16-contact--support)
 
 ---
 
